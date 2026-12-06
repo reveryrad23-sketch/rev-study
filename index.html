@@ -1,0 +1,700 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="REV STUDY — organised, understandable and affordable learning resources for every stage.">
+  <title>REV STUDY | Knowledge for every stage</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="saved-resources.css">
+</head>
+
+<body>
+
+  <div class="announcement" data-en="Your learning journey starts here." data-fr="Votre parcours d’apprentissage commence ici.">
+    Your learning journey starts here.
+  </div>
+
+  <!-- HEADER -->
+  <header class="site-header">
+
+    <a class="brand" href="#home" aria-label="REV STUDY home">
+      <span class="brand-mark">R<span>.</span></span>
+      <span class="brand-name">REV <b>STUDY</b><small>KNOWLEDGE FOR EVERY STAGE</small></span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="#home" data-en="Home" data-fr="Accueil">Home</a>
+      <a href="#shop" data-en="Explore resources" data-fr="Explorer">Explore resources</a>
+      <a href="#categories" data-en="Categories" data-fr="Catégories">Categories</a>
+      <a href="#about" data-en="About" data-fr="À propos">About</a>
+      <a href="#contact" data-en="Contact" data-fr="Contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="language-button" id="languageToggle" aria-label="Switch language">FR</button>
+
+      <button class="cart-button" id="cartToggle" aria-label="Open cart">
+        Bag <span id="cartCount">0</span>
+      </button>
+    </div>
+
+  </header>
+
+  <main>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+      <div class="hero-content">
+
+        <div class="eyebrow">
+          <span></span>
+          <span data-en="LEARN · EXPLORE · ACHIEVE" data-fr="APPRENDRE · EXPLORER · RÉUSSIR">LEARN · EXPLORE · ACHIEVE</span>
+        </div>
+
+        <h1 data-en="Make learning<br><em>make sense.</em>" data-fr="Donnez du sens<br><em>à l’apprentissage.</em>">
+          Make learning<br><em>make sense.</em>
+        </h1>
+
+        <p data-en="Thoughtfully organised study resources to help you learn with clarity, confidence and purpose — at every stage." data-fr="Des ressources d’étude soigneusement organisées pour apprendre avec clarté, confiance et détermination — à chaque étape.">
+          Thoughtfully organised study resources to help you learn with clarity, confidence and purpose — at every stage.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button button-primary" href="#shop" data-en="Explore the shop" data-fr="Explorer la boutique">
+            Explore the shop <span>↗</span>
+          </a>
+
+          <a class="text-link" href="#categories" data-en="Browse by level" data-fr="Parcourir par niveau">
+            Browse by level <span>→</span>
+          </a>
+        </div>
+
+        <div class="hero-note">
+          <span class="note-icon">✦</span>
+          <span data-en="Created for curious minds. Made for real progress." data-fr="Créé pour les esprits curieux. Pensé pour progresser.">
+            Created for curious minds. Made for real progress.
+          </span>
+        </div>
+
+      </div>
+
+      <div class="hero-art" aria-label="Decorative study resource illustration">
+
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+
+        <div class="floating-card card-top">
+          <span class="mini-label">REV / NOTES</span>
+          <strong>Learn<br>at your pace.</strong>
+          <span class="mini-lines"></span>
+        </div>
+
+        <div class="book-stack">
+          <div class="book book-back"></div>
+          <div class="book book-mid"></div>
+          <div class="book book-front">
+            <span>REV<br>STUDY</span>
+            <i>✦</i>
+          </div>
+        </div>
+
+        <div class="floating-card card-bottom">
+          <span class="check">✓</span>
+          <div>
+            <strong>Small steps.</strong>
+            <small>Meaningful progress.</small>
+          </div>
+        </div>
+
+        <div class="spark spark-a">✳</div>
+        <div class="spark spark-b">✦</div>
+        <div class="spark spark-c">·</div>
+
+      </div>
+
+    </section>
+
+    <!-- TRUST STRIP -->
+    <section class="trust-strip">
+
+      <div>
+        <strong>01</strong>
+        <span data-en="Clear & organised" data-fr="Clair et organisé">Clear & organised</span>
+      </div>
+
+      <div>
+        <strong>02</strong>
+        <span data-en="Made for learners" data-fr="Conçu pour les apprenants">Made for learners</span>
+      </div>
+
+      <div>
+        <strong>03</strong>
+        <span data-en="Learn in English or French" data-fr="Apprenez en anglais ou en français">Learn in English or French</span>
+      </div>
+
+    </section>
+
+    <!-- CATEGORIES SECTION -->
+    <section class="section categories-section" id="categories">
+
+      <div class="section-heading">
+
+        <div>
+          <div class="eyebrow">
+            <span></span>
+            <span data-en="FIND YOUR NEXT STEP" data-fr="TROUVEZ VOTRE PROCHAINE ÉTAPE">FIND YOUR NEXT STEP</span>
+          </div>
+
+          <h2 data-en="Explore by <em>learning stage.</em>" data-fr="Explorez par <em>niveau d’étude.</em>">
+            Explore by <em>learning stage.</em>
+          </h2>
+        </div>
+
+        <p data-en="From school foundations to university and professional skills, find resources that meet you where you are." data-fr="Des bases scolaires aux études universitaires et compétences professionnelles, trouvez des ressources adaptées à votre parcours.">
+          From school foundations to university and professional skills, find resources that meet you where you are.
+        </p>
+
+      </div>
+
+      <div class="category-grid">
+
+        <a class="category-card lilac" href="school.html">
+          <span class="category-number">01 / SCH</span>
+          <span class="category-icon">✳</span>
+          <h3>School</h3>
+          <p>Grades 7–9</p>
+          <span class="card-arrow">↗</span>
+        </a>
+
+        <a class="category-card rose" href="#shop" data-category-link="Secondary">
+          <span class="category-number">02 / SEC</span>
+          <span class="category-icon">⌁</span>
+          <h3>Secondary</h3>
+          <p>Grades 10–11</p>
+          <span class="card-arrow">↗</span>
+        </a>
+
+        <a class="category-card cream" href="#shop" data-category-link="Advanced">
+          <span class="category-number">03 / ADV</span>
+          <span class="category-icon">◇</span>
+          <h3>Advanced</h3>
+          <p>Grades 12–13</p>
+          <span class="card-arrow">↗</span>
+        </a>
+
+        <a class="category-card blue" href="#shop" data-category-link="University">
+          <span class="category-number">04 / UNI</span>
+          <span class="category-icon">⌂</span>
+          <h3>University</h3>
+          <p>Undergraduate & beyond</p>
+          <span class="card-arrow">↗</span>
+        </a>
+
+        <a class="category-card dark" href="#shop" data-category-link="IT & Computing">
+          <span class="category-number">05 / ITC</span>
+          <span class="category-icon">⌘</span>
+          <h3>IT & Computing</h3>
+          <p>Digital skills & technology</p>
+          <span class="card-arrow">↗</span>
+        </a>
+
+        <a class="category-card mint" href="#shop" data-category-link="TVET">
+          <span class="category-number">06 / TVT</span>
+          <span class="category-icon">✧</span>
+          <h3>TVET & Professional</h3>
+          <p>Practical skills for growth</p>
+          <span class="card-arrow">↗</span>
+        </a>
+
+      </div>
+
+    </section>
+
+    <!-- SHOP SECTION -->
+    <section class="section shop-section" id="shop">
+
+      <div class="section-heading shop-heading">
+
+        <div>
+          <div class="eyebrow">
+            <span></span>
+            <span data-en="THE RESOURCE LIBRARY" data-fr="LA BIBLIOTHÈQUE DE RESSOURCES">THE RESOURCE LIBRARY</span>
+          </div>
+
+          <h2 data-en="Resources to help<br><em>you move forward.</em>" data-fr="Des ressources pour<br><em>avancer.</em>">
+            Resources to help<br><em>you move forward.</em>
+          </h2>
+        </div>
+
+        <p data-en="Explore study guides, revision sheets and practical learning packs. This starter collection uses sample listings while your first products are being prepared." data-fr="Découvrez des guides, fiches de révision et supports pratiques. Cette collection de démonstration utilise des exemples pendant la préparation de vos premiers produits.">
+          Explore study guides, revision sheets and practical learning packs. This starter collection uses sample listings while your first products are being prepared.
+        </p>
+
+      </div>
+
+      <!-- SHOP FILTERS -->
+      <div class="shop-tools">
+
+        <label class="search-box">
+          <span>⌕</span>
+          <input id="searchInput" type="search" placeholder="Search subjects or resources..." aria-label="Search resources">
+        </label>
+
+        <!-- CATEGORY FILTER -->
+        <select id="categoryFilter" aria-label="Filter by category">
+          <option value="">All categories</option>
+          <option>School</option>
+          <option>Secondary</option>
+          <option>Advanced</option>
+          <option>University</option>
+          <option>IT & Computing</option>
+          <option>TVET</option>
+          <option>Professional</option>
+        </select>
+
+        <!-- EDUCATION LEVEL FILTER -->
+        <select id="levelFilter" aria-label="Filter by education level">
+          <option value="">All education levels</option>
+          <option>Grade 7</option>
+          <option>Grade 8</option>
+          <option>Grade 10</option>
+          <option>Undergraduate</option>
+          <option>Beginner / NCIT</option>
+          <option>Beginner programming</option>
+          <option>Beginner skills</option>
+        </select>
+
+        <!-- RESOURCE TYPE FILTER -->
+        <select id="typeFilter" aria-label="Filter by resource type">
+          <option value="">All resource types</option>
+          <option>Study notes</option>
+          <option>Revision sheets</option>
+          <option>Flashcards</option>
+          <option>Workbook</option>
+          <option>Complete study bundle</option>
+        </select>
+
+      </div>
+
+      <div class="results-line">
+        <span id="resultsCount">7 resources</span>
+        <span data-en="STARTER COLLECTION · SAMPLE LISTINGS" data-fr="COLLECTION DE DÉPART · EXEMPLES">
+          STARTER COLLECTION · SAMPLE LISTINGS
+        </span>
+      </div>
+
+      <!-- PRODUCT GRID -->
+      <div class="product-grid" id="productGrid">
+
+        <!-- 1. DATABASE SYSTEMS -->
+        <article class="product-card"
+          data-category="IT & Computing"
+          data-type="Study notes"
+          data-level="Beginner / NCIT"
+          data-search="database systems dbms introduction keys tables notes ncit">
+
+          <div class="product-cover cover-purple">
+            <span class="cover-code">ITC / 001</span>
+            <span class="cover-symbol">⌘</span>
+            <strong>DATABASE<br>SYSTEMS</strong>
+            <small>FOUNDATION NOTES</small>
+            <span class="cover-footer">REV STUDY · LEARN SERIES</span>
+          </div>
+
+          <div class="product-info">
+            <div class="product-meta">
+              <span>IT & COMPUTING</span>
+              <span>EN</span>
+            </div>
+
+            <h3>Introduction to Database Systems</h3>
+            <p>Structured beginner notes covering core database concepts.</p>
+
+            <div class="product-bottom">
+              <strong>Rs 0.00</strong>
+              <div class="product-actions">
+                <a class="details-button" href="product.html?product=dbms">View details</a>
+                <button class="add-button" data-add="dbms">Add <span>＋</span></button>
+              </div>
+            </div>
+          </div>
+
+        </article>
+
+        <!-- 2. C++ PROGRAMMING -->
+        <article class="product-card"
+          data-category="IT & Computing"
+          data-type="Revision sheets"
+          data-level="Beginner programming"
+          data-search="c++ programming loops arrays functions revision">
+
+          <div class="product-cover cover-ink">
+            <span class="cover-code">ITC / 002</span>
+            <span class="cover-symbol">{"}"}</span>
+            <strong>C++<br>PROGRAMMING</strong>
+            <small>QUICK REVISION</small>
+            <span class="cover-footer">REV STUDY · LEARN SERIES</span>
+          </div>
+
+          <div class="product-info">
+            <div class="product-meta">
+              <span>IT & COMPUTING</span>
+              <span>EN</span>
+            </div>
+
+            <h3>C++ Programming Revision Pack</h3>
+            <p>A sample revision pack for programming fundamentals.</p>
+
+            <div class="product-bottom">
+              <strong>Rs 0.00</strong>
+              <div class="product-actions">
+                <a class="details-button" href="product.html?product=cpp">View details</a>
+                <button class="add-button" data-add="cpp">Add <span>＋</span></button>
+              </div>
+            </div>
+          </div>
+
+        </article>
+
+        <!-- 3. GRADE 8 MATHEMATICS -->
+        <article class="product-card"
+          data-category="School"
+          data-type="Flashcards"
+          data-level="Grade 8"
+          data-search="mathematics grade 8 maths flashcards school">
+
+          <div class="product-cover cover-peach">
+            <span class="cover-code">SCH / 008</span>
+            <span class="cover-symbol">＋</span>
+            <strong>MATHEMATICS<br>GRADE 8</strong>
+            <small>CONCEPT FLASHCARDS</small>
+            <span class="cover-footer">REV STUDY · LEARN SERIES</span>
+          </div>
+
+          <div class="product-info">
+            <div class="product-meta">
+              <span>SCHOOL · GRADE 8</span>
+              <span>EN</span>
+            </div>
+
+            <h3>Grade 8 Mathematics Flashcards</h3>
+            <p>Quick prompts to practise and reinforce key concepts.</p>
+
+            <div class="product-bottom">
+              <strong>Rs 0.00</strong>
+              <div class="product-actions">
+                <a class="details-button" href="product.html?product=math8">View details</a>
+                <button class="add-button" data-add="math8">Add <span>＋</span></button>
+              </div>
+            </div>
+          </div>
+
+        </article>
+
+        <!-- 4. GRADE 10 BIOLOGY -->
+        <article class="product-card"
+          data-category="Secondary"
+          data-type="Study notes"
+          data-level="Grade 10"
+          data-search="biology grade 10 secondary cells study notes">
+
+          <div class="product-cover cover-blue">
+            <span class="cover-code">SEC / 010</span>
+            <span class="cover-symbol">✧</span>
+            <strong>BIOLOGY<br>FOUNDATIONS</strong>
+            <small>GRADE 10 NOTES</small>
+            <span class="cover-footer">REV STUDY · LEARN SERIES</span>
+          </div>
+
+          <div class="product-info">
+            <div class="product-meta">
+              <span>SECONDARY · GRADE 10</span>
+              <span>EN</span>
+            </div>
+
+            <h3>Biology Foundations — Grade 10</h3>
+            <p>Organised notes to support topic-by-topic learning.</p>
+
+            <div class="product-bottom">
+              <strong>Rs 0.00</strong>
+              <div class="product-actions">
+                <a class="details-button" href="product.html?product=bio10">View details</a>
+                <button class="add-button" data-add="bio10">Add <span>＋</span></button>
+              </div>
+            </div>
+          </div>
+
+        </article>
+
+        <!-- 5. MARKETING WORKBOOK -->
+        <article class="product-card"
+          data-category="University"
+          data-type="Workbook"
+          data-level="Undergraduate"
+          data-search="marketing fundamentals university workbook">
+
+          <div class="product-cover cover-green">
+            <span class="cover-code">UNI / 001</span>
+            <span class="cover-symbol">◈</span>
+            <strong>MARKETING<br>FUNDAMENTALS</strong>
+            <small>STUDY WORKBOOK</small>
+            <span class="cover-footer">REV STUDY · LEARN SERIES</span>
+          </div>
+
+          <div class="product-info">
+            <div class="product-meta">
+              <span>UNIVERSITY</span>
+              <span>EN</span>
+            </div>
+
+            <h3>Marketing Fundamentals Workbook</h3>
+            <p>A structured workbook for introductory marketing topics.</p>
+
+            <div class="product-bottom">
+              <strong>Rs 0.00</strong>
+              <div class="product-actions">
+                <a class="details-button" href="product.html?product=mkt">View details</a>
+                <button class="add-button" data-add="mkt">Add <span>＋</span></button>
+              </div>
+            </div>
+          </div>
+
+        </article>
+
+        <!-- 6. EXCEL ESSENTIALS -->
+        <article class="product-card"
+          data-category="Professional"
+          data-type="Revision sheets"
+          data-level="Beginner skills"
+          data-search="excel essentials professional spreadsheet skills">
+
+          <div class="product-cover cover-lilac">
+            <span class="cover-code">PRO / 001</span>
+            <span class="cover-symbol">▦</span>
+            <strong>EXCEL<br>ESSENTIALS</strong>
+            <small>SKILLS GUIDE</small>
+            <span class="cover-footer">REV STUDY · LEARN SERIES</span>
+          </div>
+
+          <div class="product-info">
+            <div class="product-meta">
+              <span>PROFESSIONAL</span>
+              <span>EN</span>
+            </div>
+
+            <h3>Excel Essentials Quick Guide</h3>
+            <p>A practical introduction to spreadsheet essentials.</p>
+
+            <div class="product-bottom">
+              <strong>Rs 0.00</strong>
+              <div class="product-actions">
+                <a class="details-button" href="product.html?product=excel">View details</a>
+                <button class="add-button" data-add="excel">Add <span>＋</span></button>
+              </div>
+            </div>
+          </div>
+
+        </article>
+
+        <!-- 7. GRADE 7 MATHEMATICS — COMPLETE COLLECTION -->
+        <article class="product-card"
+          data-category="School"
+          data-type="Study notes"
+          data-level="Grade 7"
+          data-search="grade 7 mathematics maths eight chapters free sample premium notes">
+
+          <div class="product-cover cover-lilac">
+            <span class="cover-code">SCH / 007</span>
+            <span class="cover-symbol">＋</span>
+            <strong>MATHEMATICS<br>GRADE 7</strong>
+            <small>COMPLETE STUDY COLLECTION</small>
+            <span class="cover-footer">REV STUDY · LEARN SERIES</span>
+          </div>
+
+          <div class="product-info">
+            <div class="product-meta">
+              <span>SCHOOL · GRADE 7</span>
+              <span>8 CHAPTERS</span>
+            </div>
+
+            <h3>Grade 7 Mathematics — Complete Notes</h3>
+            <p>Explore all eight chapters, with one free sample and premium study resources.</p>
+
+            <div class="product-bottom">
+              <strong>From Rs 50.00</strong>
+              <div class="product-actions">
+                <a class="details-button" href="product.html?product=grade7math">View resource</a>
+              </div>
+            </div>
+          </div>
+
+        </article>
+
+      </div>
+
+      <div class="empty-state" id="emptyState" hidden>
+        No resources match your search yet. Try another keyword or category.
+      </div>
+
+      <p class="demo-notice">
+        REV STUDY catalogue preview. Displayed prices are planned prices in Mauritian Rupees. Online payments and secure premium access are not active yet.
+      </p>
+
+    </section>
+
+    <!-- FREE RESOURCES BANNER -->
+    <section class="free-banner">
+
+      <div class="free-icon">✦</div>
+
+      <div>
+        <div class="eyebrow">
+          <span></span>
+          <span data-en="A LITTLE SOMETHING TO GET STARTED" data-fr="UN PETIT DÉPART">A LITTLE SOMETHING TO GET STARTED</span>
+        </div>
+
+        <h2 data-en="Good learning should<br>feel within reach." data-fr="L’apprentissage doit<br>rester accessible.">
+          Good learning should<br>feel within reach.
+        </h2>
+
+        <p data-en="We’re preparing free samples and learning tools to help you discover the REV STUDY approach." data-fr="Nous préparons des exemples gratuits et des outils pour vous faire découvrir l’approche REV STUDY.">
+          We’re preparing free samples and learning tools to help you discover the REV STUDY approach.
+        </p>
+      </div>
+
+      <a href="#contact" class="button button-light" data-en="Stay in the loop" data-fr="Restez informé">
+        Stay in the loop <span>↗</span>
+      </a>
+
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="section about-section" id="about">
+
+      <div class="about-visual">
+        <div class="about-monogram">R<span>.</span></div>
+        <div class="about-caption">REV STUDY / EST. 2026</div>
+      </div>
+
+      <div class="about-copy">
+
+        <div class="eyebrow">
+          <span></span>
+          <span data-en="THE IDEA BEHIND REV STUDY" data-fr="L’IDÉE DERRIÈRE REV STUDY">THE IDEA BEHIND REV STUDY</span>
+        </div>
+
+        <h2 data-en="Learning resources,<br><em>with intention.</em>" data-fr="Des ressources d’apprentissage,<br><em>avec intention.</em>">
+          Learning resources,<br><em>with intention.</em>
+        </h2>
+
+        <p data-en="REV STUDY is an independent educational resource project built around one simple idea: learning becomes easier to approach when information is clear, organised and accessible." data-fr="REV STUDY est un projet indépendant de ressources éducatives fondé sur une idée simple : apprendre devient plus accessible lorsque les informations sont claires, organisées et abordables.">
+          REV STUDY is an independent educational resource project built around one simple idea: learning becomes easier to approach when information is clear, organised and accessible.
+        </p>
+
+        <p data-en="Starting in Mauritius, our aim is to grow a thoughtful library of resources for learners at different stages — in English and French." data-fr="En commençant à Maurice, notre objectif est de développer une bibliothèque de ressources pour les apprenants à différents niveaux — en anglais et en français.">
+          Starting in Mauritius, our aim is to grow a thoughtful library of resources for learners at different stages — in English and French.
+        </p>
+
+        <a class="text-link" href="#contact" data-en="Get in touch" data-fr="Nous contacter">
+          Get in touch <span>→</span>
+        </a>
+
+      </div>
+
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact-section" id="contact">
+
+      <div>
+        <div class="eyebrow">
+          <span></span>
+          <span data-en="LET’S CONNECT" data-fr="RESTONS EN CONTACT">LET’S CONNECT</span>
+        </div>
+
+        <h2 data-en="Have a question<br>or an idea?" data-fr="Une question<br>ou une idée ?">
+          Have a question<br>or an idea?
+        </h2>
+
+        <p data-en="We’d love to hear from learners, parents and educators." data-fr="Nous aimerions échanger avec les apprenants, les parents et les enseignants.">
+          We’d love to hear from learners, parents and educators.
+        </p>
+      </div>
+
+      <a class="button button-primary" href="mailto:hello@revstudy.mu?subject=REV%20STUDY%20enquiry">
+        Email REV STUDY <span>↗</span>
+      </a>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+
+    <a class="brand footer-brand" href="#home">
+      <span class="brand-mark">R<span>.</span></span>
+      <span class="brand-name">REV <b>STUDY</b><small>KNOWLEDGE FOR EVERY STAGE</small></span>
+    </a>
+
+    <span>© <span id="year"></span> REV STUDY. All rights reserved.</span>
+
+    <span>Independent educational resources · Mauritius</span>
+
+  </footer>
+
+  <!-- SHOPPING BAG DRAWER -->
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag" aria-hidden="true">
+
+    <div class="cart-head">
+
+      <div>
+        <span class="eyebrow">YOUR BAG</span>
+        <h2>Your Bag</h2>
+      </div>
+
+      <button id="cartClose" aria-label="Close bag">×</button>
+
+    </div>
+
+    <div class="cart-items" id="cartItems">
+      <p class="cart-empty">Your bag is empty for now.</p>
+    </div>
+
+    <div class="cart-foot">
+
+      <div class="cart-total">
+        <span>Demo total</span>
+        <strong id="cartTotal">Rs 0.00</strong>
+      </div>
+
+      <p>This is a demonstration cart. Checkout and payments are not active yet.</p>
+
+      <button class="button button-primary checkout-button" id="demoCheckout">
+        Continue (demo only)
+      </button>
+
+    </div>
+
+  </aside>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- WEBSITE SCRIPTS -->
+  <script src="script.js"></script>
+  <script src="saved-resources.js"></script>
+
+</body>
+</html>

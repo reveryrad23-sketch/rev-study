@@ -1,0 +1,1119 @@
+
+/* =====================================================
+   REV STUDY — SAVED RESOURCES
+   Independent from the shopping bag
+===================================================== */
+
+/* ---------- FLOATING SAVED BUTTON ---------- */
+
+.saved-resource-button {
+  position: fixed;
+  z-index: 60;
+  right: 0;
+  top: 48%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 13px 12px 13px 14px;
+
+  border: 1px solid #e4dced;
+  border-right: 0;
+  border-radius: 9px 0 0 9px;
+
+  background: #ffffff;
+  color: #51406f;
+  box-shadow: 0 8px 28px #3020441c;
+
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+
+  font: 700 10px var(--display, 'Manrope', Arial, sans-serif);
+  letter-spacing: .02em;
+
+  writing-mode: vertical-rl;
+  transform: translateY(-50%);
+
+  transition:
+    background .2s,
+    box-shadow .2s;
+}
+
+.saved-resource-button:hover {
+  background: #f5f1fa;
+  box-shadow: 0 10px 30px #30204425;
+}
+
+.saved-resource-button:active {
+  cursor: grabbing;
+}
+
+.saved-resource-button.is-positioned {
+  right: auto;
+  bottom: auto;
+  transform: none;
+  border: 1px solid #e4dced;
+  border-radius: 9px;
+}
+
+.saved-resource-button.is-dragging {
+  cursor: grabbing;
+  box-shadow: 0 12px 35px #30204435;
+  transition: none;
+}
+
+.saved-resource-icon {
+  font-size: 17px;
+  line-height: 1;
+  writing-mode: horizontal-tb;
+}
+
+.saved-resource-count {
+  min-width: 19px;
+  height: 19px;
+  padding: 0 5px;
+
+  display: inline-grid;
+  place-items: center;
+
+  border-radius: 20px;
+  background: #eee8f7;
+  color: #5e4a82;
+
+  font: 700 9px var(--sans, Arial, sans-serif);
+  writing-mode: horizontal-tb;
+}
+
+
+/* ---------- SAVED RESOURCES DRAWER ---------- */
+
+.saved-drawer {
+  position: fixed;
+  z-index: 75;
+  right: 0;
+  top: 0;
+
+  height: 100vh;
+  height: 100dvh;
+  width: min(420px, 92vw);
+  padding: 27px;
+
+  background: #ffffff;
+  box-shadow: -15px 0 50px #1c172522;
+
+  transform: translateX(110%);
+  transition: transform .3s ease;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.saved-drawer.open {
+  transform: translateX(0);
+}
+
+.saved-drawer-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+
+  border-bottom: 1px solid var(--line, #e9e6ee);
+  padding-bottom: 20px;
+}
+
+.saved-drawer-head h2 {
+  font: 700 22px var(--display, Arial, sans-serif);
+  margin: 4px 0;
+}
+
+.saved-drawer-head p {
+  margin: 4px 0 0;
+  color: #8b8494;
+  font-size: 10px;
+}
+
+.saved-drawer-head button {
+  border: 0;
+  background: none;
+  color: #514367;
+  font-size: 27px;
+  cursor: pointer;
+}
+
+.saved-items {
+  flex: 1;
+  overflow: auto;
+  padding: 17px 0;
+}
+
+.saved-empty {
+  padding: 35px 12px;
+  text-align: center;
+  color: #8b8494;
+  font-size: 12px;
+}
+
+.saved-empty span {
+  display: block;
+  font-size: 27px;
+  color: #a58bcf;
+  margin-bottom: 10px;
+}
+
+.saved-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+
+  padding: 14px 0;
+  border-bottom: 1px solid #f0edf3;
+}
+
+.saved-item-copy {
+  min-width: 0;
+}
+
+.saved-item-copy strong {
+  display: block;
+  font: 700 12px/1.45 var(--display, Arial, sans-serif);
+  color: var(--ink, #242033);
+}
+
+.saved-item-copy small {
+  display: block;
+  margin-top: 4px;
+  color: #928b9b;
+  font-size: 9px;
+}
+
+.saved-item-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.saved-item-actions a,
+.saved-item-actions button {
+  border: 0;
+  background: #f1edf7;
+  color: #675286;
+  padding: 7px 9px;
+  border-radius: 3px;
+  font-size: 9px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.saved-item-actions button {
+  background: transparent;
+  color: #9b82bf;
+}
+
+.saved-drawer-foot {
+  border-top: 1px solid var(--line, #e9e6ee);
+  padding-top: 15px;
+  color: #8b8494;
+  font-size: 10px;
+  line-height: 1.65;
+}
+
+
+/* ---------- SAVE BUTTONS ON RESOURCE CARDS ---------- */
+
+.save-resource-button {
+  border: 1px solid #e7e1ee;
+  background: #ffffff;
+  color: #69558a;
+  padding: 7px 9px;
+  border-radius: 3px;
+
+  font-size: 9px;
+  font-weight: 700;
+  cursor: pointer;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  white-space: nowrap;
+}
+
+.save-resource-button:hover,
+.save-resource-button.is-saved {
+  background: #f0ecf6;
+  border-color: #d8cce9;
+  color: #594477;
+}
+
+.save-resource-button .save-heart {
+  font-size: 13px;
+}
+
+.product-actions .save-resource-button {
+  padding: 7px 9px;
+}
+
+.detail-save-button {
+  min-height: 43px;
+}
+
+
+/* ---------- SAVED RESOURCES BACKDROP ---------- */
+
+.saved-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 65;
+
+  background: #20182d66;
+  opacity: 0;
+  pointer-events: none;
+
+  transition: opacity .3s;
+}
+
+.saved-backdrop.show {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+
+/* ---------- FLOATING BOOK ON RESOURCE DETAIL PAGE ---------- */
+
+.product-page-body #detailCover {
+  animation: revBookFloat 3.5s ease-in-out infinite;
+  transform-origin: center center;
+  will-change: transform;
+}
+
+@keyframes revBookFloat {
+  0%, 100% {
+    transform: translateY(0) rotate(-1deg);
+  }
+
+  50% {
+    transform: translateY(-12px) rotate(1deg);
+  }
+}
+
+
+/* ---------- MOBILE ---------- */
+
+@media (max-width: 720px) {
+  .saved-resource-button:not(.is-positioned) {
+    top: auto;
+    bottom: 22px;
+    right: 16px;
+
+    transform: none;
+    writing-mode: horizontal-tb;
+
+    border: 1px solid #e4dced;
+    border-radius: 30px;
+
+    padding: 12px 15px;
+    box-shadow: 0 8px 25px #30204424;
+  }
+
+  .saved-resource-button.is-positioned {
+    writing-mode: horizontal-tb;
+    border-radius: 30px;
+  }
+
+  .saved-drawer {
+    padding: 22px;
+  }
+
+  .product-actions .save-resource-button {
+    flex: 1;
+  }
+}
+
+
+/* ---------- REDUCED MOTION ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  .saved-resource-button,
+  .saved-drawer,
+  .saved-backdrop {
+    transition: none;
+  }
+
+  .product-page-body #detailCover {
+    animation: none;
+  }
+}
+
+
+/* =====================================================
+   FINAL FIX — KEEP SAVED BUTTON FLOATING
+===================================================== */
+
+body > #savedResourceToggle {
+  position: fixed !important;
+
+  right: 18px !important;
+  left: auto !important;
+
+  top: 48% !important;
+  bottom: auto !important;
+
+  width: auto !important;
+  height: auto !important;
+
+  z-index: 9999 !important;
+
+  transform: translateY(-50%) !important;
+
+  margin: 0 !important;
+
+  cursor: grab !important;
+  touch-action: none !important;
+}
+
+body > #savedResourceToggle.is-positioned {
+  position: fixed !important;
+
+  right: auto !important;
+  bottom: auto !important;
+
+  transform: none !important;
+
+  margin: 0 !important;
+}
+
+body > #savedResourceToggle.is-dragging {
+  position: fixed !important;
+  cursor: grabbing !important;
+  z-index: 9999 !important;
+}
+
+@media (max-width: 720px) {
+  body > #savedResourceToggle:not(.is-positioned) {
+    position: fixed !important;
+
+    left: auto !important;
+    right: 18px !important;
+
+    top: auto !important;
+    bottom: 22px !important;
+
+    transform: none !important;
+  }
+}
+
+body > #savedResourceDrawer {
+  position: fixed !important;
+  z-index: 10001 !important;
+}
+
+body > #savedResourceBackdrop {
+  position: fixed !important;
+  z-index: 10000 !important;
+}
+
+
+/* =====================================================
+   REV STUDY — SHOPPING BAG VISIBILITY FIX
+===================================================== */
+
+#cartDrawer {
+  position: fixed !important;
+  top: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  left: auto !important;
+
+  width: min(420px, 92vw) !important;
+  height: 100vh !important;
+  height: 100dvh !important;
+
+  background: #ffffff !important;
+  z-index: 1001 !important;
+
+  transform: translateX(110%) !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+
+  overflow-y: auto !important;
+  transition:
+    transform 0.3s ease,
+    opacity 0.3s ease,
+    visibility 0.3s ease !important;
+}
+
+#cartDrawer.open {
+  transform: translateX(0) !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  pointer-events: auto !important;
+}
+
+#drawerBackdrop {
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: 1000 !important;
+
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+
+#drawerBackdrop.show {
+  opacity: 1 !important;
+  visibility: visible !important;
+  pointer-events: auto !important;
+}
+
+#cartDrawer,
+#drawerBackdrop {
+  margin: 0 !important;
+}
+
+
+/* =====================================================
+   REV STUDY — DEMO CHECKOUT
+===================================================== */
+
+.checkout-modal[hidden] {
+  display: none !important;
+}
+
+.checkout-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(20, 13, 35, 0.76);
+  backdrop-filter: blur(9px);
+  overflow-y: auto;
+}
+
+.checkout-panel {
+  position: relative;
+  width: 100%;
+  max-width: 490px;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 36px;
+  border: 1px solid rgba(190, 160, 255, 0.35);
+  border-radius: 24px;
+  background: linear-gradient(145deg, #fffaff, #f5edff);
+  box-shadow: 0 25px 80px rgba(0, 0, 0, 0.3);
+  animation: checkoutAppear 0.35s ease both;
+}
+
+.checkout-panel h2 {
+  margin: 12px 0;
+  color: #49306d;
+  font-family: "Manrope", sans-serif;
+  font-size: 27px;
+}
+
+.checkout-panel p {
+  color: #756784;
+  line-height: 1.7;
+}
+
+.checkout-close {
+  position: absolute;
+  top: 15px;
+  right: 18px;
+  width: 35px;
+  height: 35px;
+  border: 0;
+  border-radius: 50%;
+  background: #eee2fa;
+  color: #684a8d;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.checkout-order-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 13px 0;
+  border-bottom: 1px solid #e9dff2;
+  color: #554267;
+  font-size: 14px;
+}
+
+.checkout-order-item strong {
+  color: #65428c;
+  text-align: right;
+}
+
+.checkout-total {
+  font-size: 17px;
+  font-weight: 800;
+}
+
+#checkoutForm {
+  display: grid;
+  gap: 13px;
+  margin-top: 25px;
+}
+
+#checkoutForm label {
+  color: #553c70;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+#checkoutForm select,
+#checkoutForm input {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid #d9c7ed;
+  border-radius: 11px;
+  background: #fff;
+  color: #49365e;
+  font: inherit;
+  outline: none;
+}
+
+#checkoutForm select:focus,
+#checkoutForm input:focus {
+  border-color: #9870c5;
+  box-shadow: 0 0 0 3px rgba(152, 112, 197, 0.13);
+}
+
+.demo-payment-notice {
+  padding: 14px;
+  border: 1px solid #e5d4fa;
+  border-radius: 12px;
+  background: #f0e5ff;
+  color: #634580;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.demo-payment-notice p {
+  margin: 5px 0 0;
+  font-size: 12px;
+}
+
+#checkoutForm .button,
+.confirmation-panel .button {
+  width: 100%;
+  margin-top: 8px;
+  cursor: pointer;
+}
+
+.confirmation-panel .button-secondary {
+  background: #eee3f8;
+  color: #684b86;
+  border: 1px solid #dbc8ef;
+}
+
+.success-panel {
+  text-align: center;
+  overflow: hidden;
+}
+
+.success-icon {
+  display: grid;
+  place-items: center;
+  width: 76px;
+  height: 76px;
+  margin: 25px auto 15px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #e8d5ff, #fce2f4);
+  color: #8557ad;
+  font-size: 38px;
+  animation: successPulse 1.5s ease-in-out infinite;
+}
+
+.success-panel h2 {
+  color: #68428c;
+  font-size: 25px;
+}
+
+.success-panel .button {
+  width: 100%;
+  margin-top: 20px;
+}
+
+@keyframes checkoutAppear {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes successPulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.09);
+  }
+}
+
+
+/* =====================================================
+   PURCHASE FIREWORKS
+===================================================== */
+
+#purchaseFireworks {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.firework-spark {
+  position: absolute;
+  left: var(--spark-x);
+  top: var(--spark-y);
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #b98be8;
+  box-shadow:
+    0 0 8px #c99cf5,
+    0 0 18px #e4b7ff;
+  opacity: 0;
+  animation: fireworkBurst 1.8s ease-out var(--spark-delay) infinite;
+}
+
+.firework-spark:nth-child(3n) {
+  background: #f4b8d8;
+  box-shadow: 0 0 12px #f4b8d8;
+}
+
+.firework-spark:nth-child(3n + 1) {
+  background: #e7c47c;
+  box-shadow: 0 0 12px #e7c47c;
+}
+
+@keyframes fireworkBurst {
+  0% {
+    opacity: 0;
+    transform: scale(0);
+  }
+  20% {
+    opacity: 1;
+    transform: scale(1.8);
+  }
+  65% {
+    opacity: 0.8;
+    transform: scale(0.8) translate(12px, -15px);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0) translate(20px, -25px);
+  }
+}
+
+
+/* =====================================================
+   MOBILE CHECKOUT
+===================================================== */
+
+@media (max-width: 520px) {
+  .checkout-modal {
+    padding: 12px;
+  }
+
+  .checkout-panel {
+    padding: 28px 21px;
+    border-radius: 19px;
+  }
+
+  .checkout-panel h2 {
+    font-size: 23px;
+  }
+}
+
+
+/* =====================================================
+   REV STUDY — CHECKOUT MODAL POSITIONING FIX
+===================================================== */
+
+.checkout-modal {
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: 20000 !important;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100% !important;
+  min-height: 100vh !important;
+  min-height: 100dvh !important;
+
+  padding: 20px !important;
+  background: rgba(20, 13, 35, 0.76) !important;
+  backdrop-filter: blur(9px);
+}
+
+.checkout-modal[hidden] {
+  display: none !important;
+}
+
+
+/* =====================================================
+   REV STUDY — FREE AND PREMIUM CHAPTER LABELS
+===================================================== */
+
+.math-chapter-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.chapter-access-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px 11px;
+  border-radius: 30px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+.free-badge {
+  color: #286b50;
+  background: #dff5e9;
+}
+
+.premium-badge {
+  color: #7145a5;
+  background: #eee2ff;
+}
+
+.premium-chapter-message {
+  margin: 8px 0 0;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: rgba(182, 140, 255, 0.10);
+  color: inherit;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+
+/* =====================================================
+   REV STUDY — CHAPTER SECTION
+===================================================== */
+
+.math-chapters-section {
+  width: 100%;
+  margin-top: 28px;
+  padding: 24px;
+  border: 1px solid #e8def2;
+  border-radius: 18px;
+  background: linear-gradient(145deg, #ffffff, #faf7ff);
+  box-shadow: 0 8px 28px rgba(55, 35, 80, 0.06);
+  box-sizing: border-box;
+}
+
+.math-chapters-section[hidden] {
+  display: none !important;
+}
+
+.math-chapters-section h2 {
+  margin: 0 0 8px;
+  color: #49365f;
+  font-family: "Manrope", sans-serif;
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.math-chapters-section > p {
+  margin: 0 0 20px;
+  color: #82768f;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+
+/* =====================================================
+   REV STUDY — INDIVIDUAL CHAPTER CARDS
+===================================================== */
+
+.math-chapters-list {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  width: 100%;
+}
+
+.math-chapter-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+
+  width: 100%;
+  padding: 18px;
+
+  border: 1px solid #e8dff2;
+  border-radius: 14px;
+
+  background: #ffffff;
+  box-shadow: 0 4px 15px rgba(64, 42, 89, 0.045);
+
+  box-sizing: border-box;
+
+  transition:
+    transform .2s ease,
+    border-color .2s ease,
+    box-shadow .2s ease;
+}
+
+.math-chapter-card:hover {
+  transform: translateY(-2px);
+  border-color: #d5c2ed;
+  box-shadow: 0 9px 24px rgba(91, 64, 125, 0.10);
+}
+
+
+/* CHAPTER TITLE AND ACCESS LABEL */
+
+.math-chapter-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 0;
+}
+
+.math-chapter-heading strong {
+  flex: 1;
+  min-width: 0;
+
+  color: #453455;
+  font-family: "Manrope", sans-serif;
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.55;
+}
+
+
+/* FREE AND PREMIUM LABELS */
+
+.chapter-access-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  padding: 6px 12px;
+  border-radius: 30px;
+
+  font-family: "DM Sans", sans-serif;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+.free-badge {
+  color: #286b50;
+  background: #e0f5e9;
+  border: 1px solid #c9ead8;
+}
+
+.premium-badge {
+  color: #7145a5;
+  background: #f0e7fc;
+  border: 1px solid #e2d3f4;
+}
+
+
+/* =====================================================
+   REV STUDY — CHAPTER ACTION BUTTONS
+===================================================== */
+
+.math-chapter-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  width: 100%;
+}
+
+.math-chapter-actions button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+
+  min-height: 39px;
+  padding: 10px 15px;
+
+  border: 1px solid transparent;
+  border-radius: 9px;
+
+  font-family: "DM Sans", sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    background .2s ease,
+    color .2s ease,
+    border-color .2s ease,
+    transform .2s ease,
+    box-shadow .2s ease;
+}
+
+
+/* READ ONLINE */
+
+.math-chapter-actions .math-read-link {
+  background: #75539a;
+  border-color: #75539a;
+  color: #ffffff;
+}
+
+.math-chapter-actions .math-read-link:hover {
+  background: #624282;
+  border-color: #624282;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 14px rgba(117, 83, 154, 0.20);
+}
+
+
+/* DOWNLOAD PDF */
+
+.math-chapter-actions .math-download-link {
+  background: #f4effa;
+  border-color: #e3d7f0;
+  color: #684b88;
+}
+
+.math-chapter-actions .math-download-link:hover {
+  background: #eae0f5;
+  border-color: #cdb8e4;
+  transform: translateY(-2px);
+}
+
+
+/* PREMIUM BUTTONS */
+
+.math-chapter-actions button[data-chapter-action="premium"] {
+  background: #f3edfb;
+  border: 1px solid #dfd0ef;
+  color: #7853a4;
+}
+
+.math-chapter-actions button[data-chapter-action="premium"]:hover {
+  background: #e9ddf7;
+  border-color: #cdb5e8;
+  transform: translateY(-2px);
+}
+
+
+/* =====================================================
+   REV STUDY — PREMIUM CHAPTER MESSAGE
+===================================================== */
+
+.premium-chapter-message {
+  margin: 0;
+  padding: 11px 13px;
+  border: 1px solid #eadff6;
+  border-radius: 10px;
+  background: #f8f4fc;
+  color: #78658c;
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+
+/* =====================================================
+   REV STUDY — CHAPTER RESPONSIVE DESIGN
+===================================================== */
+
+@media (max-width: 720px) {
+
+  .math-chapters-section {
+    margin-top: 22px;
+    padding: 18px;
+  }
+
+  .math-chapters-section h2 {
+    font-size: 19px;
+  }
+
+  .math-chapter-card {
+    padding: 15px;
+  }
+
+  .math-chapter-heading {
+    align-items: flex-start;
+  }
+
+  .math-chapter-heading strong {
+    font-size: 13px;
+  }
+
+  .math-chapter-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .math-chapter-actions button {
+    width: 100%;
+    min-width: 0;
+    padding: 10px 7px;
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 380px) {
+
+  .math-chapter-actions {
+    grid-template-columns: 1fr;
+  }
+
+  .math-chapter-actions button {
+    width: 100%;
+  }
+
+}
+
+
+/* =====================================================
+   REV STUDY — REDUCED MOTION FOR CHAPTER CARDS
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .math-chapter-card,
+  .math-chapter-actions button {
+    transition: none;
+  }
+
+  .math-chapter-card:hover,
+  .math-chapter-actions button:hover {
+    transform: none;
+  }
+
+}

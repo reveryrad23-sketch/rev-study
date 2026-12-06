@@ -1,0 +1,384 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore this learning resource from REV STUDY.">
+  <title>Resource details | REV STUDY</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="saved-resources.css">
+
+  <style>
+    /* =====================================================
+       REV STUDY — ACTUAL PDF PREVIEW
+    ===================================================== */
+
+    .resource-pdf-preview {
+      width: 100%;
+      margin-top: 24px;
+      overflow: hidden;
+      border: 1px solid rgba(182, 140, 255, 0.25);
+      border-radius: 16px;
+      background: #fff;
+    }
+
+    .resource-pdf-preview[hidden] {
+      display: none !important;
+    }
+
+    .resource-preview-heading {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      padding: 16px;
+      background: #f4edff;
+      color: #49316b;
+    }
+
+    .resource-preview-heading strong {
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .resource-preview-heading span {
+      font-size: 13px;
+    }
+
+    .resource-pdf-preview iframe {
+      display: block;
+      width: 100%;
+      height: 600px;
+      border: none;
+      background: #f5f3f8;
+    }
+
+    .resource-preview-caption {
+      padding: 12px 16px;
+      margin: 0;
+      color: #655b70;
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 600px) {
+      .resource-pdf-preview iframe {
+        height: 480px;
+      }
+    }
+  </style>
+</head>
+
+<body class="product-page-body">
+
+  <div class="announcement">
+    Thoughtfully organised resources for every stage.
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="index.html#home">
+      <span class="brand-mark">R<span>.</span></span>
+      <span class="brand-name">
+        REV <b>STUDY</b>
+        <small>KNOWLEDGE FOR EVERY STAGE</small>
+      </span>
+    </a>
+
+    <nav class="main-nav product-nav">
+      <a href="index.html#home">Home</a>
+      <a href="index.html#shop">Explore resources</a>
+      <a href="index.html#categories">Categories</a>
+      <a href="index.html#about">About</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="back-to-shop" href="index.html#shop">← Back to shop</a>
+    </div>
+  </header>
+
+  <main class="product-detail-main">
+
+    <div class="breadcrumbs">
+      <a href="index.html">Home</a>
+      <span>/</span>
+      <a href="index.html#shop">Resources</a>
+      <span>/</span>
+      <span id="breadcrumbName">Resource</span>
+    </div>
+
+    <section class="product-detail-layout" id="productDetail" hidden>
+
+      <div class="detail-left">
+
+        <div class="detail-cover" id="detailCover">
+          <span class="cover-code" id="detailCode"></span>
+          <span class="cover-symbol" id="detailSymbol"></span>
+          <strong id="detailCoverTitle"></strong>
+          <small id="detailSubtitle"></small>
+          <span class="cover-footer">REV STUDY · LEARN SERIES</span>
+        </div>
+
+        <!-- DEFAULT RESOURCE PREVIEW -->
+        <div class="preview-placeholder">
+          <div class="preview-page">
+            <span class="preview-page-brand">REV STUDY</span>
+            <div class="preview-page-line wide"></div>
+            <div class="preview-page-line"></div>
+            <div class="preview-page-heading">A clearer way to learn.</div>
+            <div class="preview-page-line wide"></div>
+            <div class="preview-page-line"></div>
+            <div class="preview-page-line short"></div>
+            <div class="preview-page-box"></div>
+            <div class="preview-page-line wide"></div>
+            <div class="preview-page-line"></div>
+            <span class="preview-page-number">SAMPLE PREVIEW</span>
+          </div>
+
+          <div class="preview-copy">
+            <strong>Resource preview</strong>
+            <p>
+              Sample pages will appear here once this resource
+              has been finalised and approved for publication.
+            </p>
+          </div>
+        </div>
+
+        <!-- ACTUAL GRADE 7 MATHEMATICS PDF PREVIEW -->
+        <div class="resource-pdf-preview" id="resourcePdfPreview" hidden>
+
+          <div class="resource-preview-heading">
+            <strong>Free Sample — Chapter 1</strong>
+            <span>Types of Numbers and Integers</span>
+          </div>
+
+          <iframe
+            id="resourcePreviewFrame"
+            title="Grade 7 Mathematics Chapter 1 PDF Preview"
+            loading="lazy"
+          ></iframe>
+
+          <p class="resource-preview-caption">
+            Explore the free sample chapter before accessing
+            the premium chapters.
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="math-chapters-section" id="mathChaptersSection" hidden>
+        <h2>Available Chapters</h2>
+        <p>Read your notes online or download a chapter for offline study.</p>
+
+        <div class="math-chapters-list" id="mathChaptersList"></div>
+      </div>
+
+      <div class="detail-copy">
+
+        <div class="product-meta">
+          <span id="detailCategory"></span>
+          <span id="detailLanguage"></span>
+        </div>
+
+        <div class="detail-status">REV STUDY LEARNING RESOURCE</div>
+
+        <h1 id="detailTitle"></h1>
+
+        <p class="detail-description" id="detailDescription"></p>
+
+        <div class="detail-facts" id="detailFacts"></div>
+
+        <div class="detail-price-row">
+          <div>
+            <span class="price-label">DEMO LISTING PRICE</span>
+            <strong id="detailPrice">Rs 0.00</strong>
+          </div>
+
+          <button class="button button-primary" id="detailAddButton">
+            Add to demo bag <span>＋</span>
+          </button>
+        </div>
+
+        <div class="detail-divider"></div>
+
+        <h2>What’s included</h2>
+        <ul class="detail-includes" id="detailIncludes"></ul>
+
+        <div class="detail-note">
+          <span>✦</span>
+          <p>
+            <strong>Before you purchase</strong><br>
+            This is currently a sample catalogue listing.
+            No PDF is available to download and no payment will be taken.
+          </p>
+        </div>
+
+        <a class="detail-back-link" href="index.html#shop">
+          ← Browse more learning resources
+        </a>
+
+      </div>
+    </section>
+
+    <section class="not-found" id="notFound" hidden>
+      <div class="not-found-mark">R.</div>
+      <h1>Resource not found</h1>
+      <p>
+        We couldn't find that resource. It may have been moved
+        or the link may be incorrect.
+      </p>
+      <a class="button button-primary" href="index.html#shop">
+        Return to the resource library <span>↗</span>
+      </a>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="index.html">
+      <span class="brand-mark">R<span>.</span></span>
+      <span class="brand-name">
+        REV <b>STUDY</b>
+        <small>KNOWLEDGE FOR EVERY STAGE</small>
+      </span>
+    </a>
+
+    <span>© <span id="year"></span> REV STUDY. All rights reserved.</span>
+    <span>Independent educational resources · Mauritius</span>
+  </footer>
+
+  <!-- EXISTING SHOPPING BAG -->
+  <aside class="cart-drawer" id="cartDrawer"
+         aria-label="Shopping bag" aria-hidden="true">
+
+    <div class="cart-head">
+      <div>
+        <span class="eyebrow">YOUR BAG</span>
+        <h2>Your bag</h2>
+      </div>
+      <button id="cartClose" aria-label="Close bag">×</button>
+    </div>
+
+    <div class="cart-items" id="cartItems">
+      <p class="cart-empty">Your bag is empty for now.</p>
+    </div>
+
+    <div class="cart-foot">
+      <div class="cart-total">
+        <span>Demo total</span>
+        <strong id="cartTotal">Rs 0.00</strong>
+      </div>
+
+      <p>
+        This is a demonstration cart. Checkout and payments
+        are not active yet.
+      </p>
+
+      <button class="button button-primary checkout-button" id="demoCheckout">
+        Continue (demo only)
+      </button>
+    </div>
+  </aside>
+
+  <!-- DEMO CHECKOUT -->
+  <section class="checkout-modal" id="checkoutModal" hidden>
+    <div class="checkout-panel">
+      <button class="checkout-close" id="checkoutClose">×</button>
+
+      <span class="eyebrow">REV STUDY CHECKOUT</span>
+      <h2>Complete your order</h2>
+      <p>You're one step closer to learning something new!</p>
+
+      <div id="checkoutOrderSummary"></div>
+
+      <form id="checkoutForm">
+        <label for="paymentMethod">Choose your payment method</label>
+
+        <select id="paymentMethod" required>
+          <option value="">Select a payment method</option>
+          <option value="Demo bank card">Demo bank card</option>
+          <option value="Demo mobile payment">Demo mobile payment</option>
+        </select>
+
+        <div class="demo-payment-notice">
+          <strong>DEMO PAYMENT ONLY</strong>
+          <p>No real payment will be processed. Do not enter genuine banking details.</p>
+        </div>
+
+        <label for="demoReference">Demo payment reference</label>
+        <input
+          type="text"
+          id="demoReference"
+          placeholder="Enter a test reference (e.g. REV-DEMO-001)"
+          required
+        />
+
+        <button type="submit" class="button button-primary">
+          Pay Now
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- PAYMENT CONFIRMATION -->
+  <section class="checkout-modal" id="paymentConfirmModal" hidden>
+    <div class="checkout-panel confirmation-panel">
+      <span class="eyebrow">FINAL CHECK</span>
+      <h2>Confirm your payment</h2>
+
+      <p>Please review your order before confirming.</p>
+
+      <div id="confirmationSummary"></div>
+
+      <div class="demo-payment-notice">
+        This is a simulated purchase. No money will be charged.
+      </div>
+
+      <button class="button button-primary" id="confirmPayment">
+        Confirm Payment
+      </button>
+
+      <button class="button button-secondary" id="backToCheckout">
+        Go Back
+      </button>
+    </div>
+  </section>
+
+  <!-- PURCHASE SUCCESS -->
+  <section class="checkout-modal" id="purchaseSuccessModal" hidden>
+    <div class="checkout-panel success-panel">
+      <div id="purchaseFireworks" aria-hidden="true"></div>
+
+      <div class="success-icon">✦</div>
+      <span class="eyebrow">REV STUDY</span>
+
+      <h2>Thank You for Your Purchase!</h2>
+
+      <p>
+        I hope you enjoy your REV STUDY resources!
+        Keep learning, keep growing, and don't forget to come back again.
+      </p>
+
+      <button class="button button-primary" id="successClose">
+        Continue Exploring
+      </button>
+    </div>
+  </section>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- EXISTING PRODUCT PAGE SCRIPT -->
+  <script src="products-data.js"></script>
+  <script src="product-page.js"></script>
+
+  <!-- SAVED RESOURCES FEATURE -->
+  <script src="saved-resources.js"></script>
+
+</body>
+</html>

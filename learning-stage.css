@@ -1,0 +1,846 @@
+
+/* =====================================================
+   REV STUDY — LEARNING STAGE
+   Grades 7–9
+===================================================== */
+
+.stage-main{
+  max-width:1180px;
+  margin:0 auto;
+  padding:24px 7% 90px;
+}
+
+.stage-breadcrumb{
+  display:flex;
+  gap:10px;
+  color:#9a93a2;
+  font-size:10px;
+  margin:6px 0 28px;
+}
+
+.stage-breadcrumb a:hover{
+  color:var(--purple);
+}
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.stage-hero{
+  display:grid;
+  grid-template-columns:1.05fr .95fr;
+  gap:7%;
+  align-items:center;
+  min-height:410px;
+  padding:30px 0 58px;
+}
+
+.stage-kicker{
+  font-size:9px;
+  letter-spacing:.19em;
+  font-weight:700;
+  color:#9b87bc;
+  margin:24px 0 10px;
+}
+
+.stage-hero h1{
+  font:800 clamp(43px,6vw,68px)/.98 var(--display);
+  letter-spacing:-.065em;
+  margin:0 0 20px;
+  color:var(--ink);
+}
+
+.stage-hero h1 em,
+.stage-section-heading h2 em,
+.stage-cta h2 em{
+  font-style:normal;
+  color:#8c73b2;
+}
+
+.stage-intro{
+  max-width:480px;
+  color:#777182;
+  font-size:13px;
+  line-height:1.9;
+  margin:0 0 25px;
+}
+
+.stage-hero .button{
+  font-size:10px;
+}
+
+.stage-hero-art{
+  min-height:330px;
+  position:relative;
+  display:grid;
+  place-items:center;
+  background:linear-gradient(145deg,#f2edf8,#e8e0f1);
+  border-radius:5px;
+  overflow:hidden;
+}
+
+.stage-orbit{
+  width:280px;
+  height:280px;
+  border:1px solid #9a83bc55;
+  border-radius:50%;
+  position:absolute;
+  box-shadow:0 0 0 25px #ffffff35,0 0 0 55px #ffffff25;
+}
+
+.stage-art-card{
+  width:205px;
+  height:245px;
+  background:linear-gradient(145deg,#806aa7,#4e3c68);
+  box-shadow:0 22px 45px #4d3b682c;
+  position:relative;
+  padding:24px;
+  color:white;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  transform:rotate(-5deg);
+  z-index:1;
+}
+
+.stage-art-card span{
+  position:absolute;
+  top:20px;
+  font-size:8px;
+  letter-spacing:.18em;
+  color:#ffffffa8;
+}
+
+.stage-art-card strong{
+  font:800 29px/1.08 var(--display);
+  letter-spacing:-.04em;
+}
+
+.stage-art-card i{
+  position:absolute;
+  right:20px;
+  top:70px;
+  font-style:normal;
+  font-size:33px;
+  color:#ffffff75;
+}
+
+.stage-art-card small{
+  position:absolute;
+  bottom:20px;
+  font-size:8px;
+  letter-spacing:.18em;
+  color:#ffffff9e;
+}
+
+.stage-art-dot{
+  position:absolute;
+  width:14px;
+  height:14px;
+  border-radius:50%;
+  background:#bba7d7;
+}
+
+.dot-one{
+  top:48px;
+  right:75px;
+}
+
+.dot-two{
+  bottom:58px;
+  left:68px;
+  width:9px;
+  height:9px;
+  background:#b9869e;
+}
+
+/* =====================================================
+   GRADE SECTION
+===================================================== */
+
+.stage-section{
+  padding:40px 0 60px;
+  border-top:1px solid var(--line);
+}
+
+.stage-section-heading{
+  display:flex;
+  justify-content:space-between;
+  align-items:end;
+  gap:25px;
+  margin-bottom:24px;
+}
+
+.stage-section-heading h2{
+  font:800 clamp(27px,3.6vw,39px)/1.1 var(--display);
+  letter-spacing:-.05em;
+  margin:10px 0 0;
+}
+
+.stage-section-heading>p{
+  max-width:350px;
+  color:#827b8b;
+  font-size:11px;
+  line-height:1.8;
+  margin:0 0 3px;
+}
+
+.grade-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:15px;
+}
+
+.grade-card{
+  border:1px solid #e9e4ef;
+  background:#fff;
+  text-align:left;
+  padding:22px 23px 20px;
+  min-height:205px;
+  position:relative;
+  cursor:pointer;
+  transition:.2s;
+  color:var(--ink);
+  font-family:inherit;
+}
+
+.grade-card:hover,
+.grade-card.selected{
+  border-color:#a18abc;
+  background:#f8f5fb;
+  transform:translateY(-3px);
+  box-shadow:0 12px 28px #3e2d5710;
+}
+
+.grade-number{
+  font-size:8px;
+  letter-spacing:.16em;
+  color:#9b8eaa;
+  font-weight:700;
+}
+
+.grade-large{
+  display:block;
+  font:800 51px/.95 var(--display);
+  color:#8e78b1;
+  margin:23px 0 8px;
+  letter-spacing:-.06em;
+}
+
+.grade-card strong{
+  font:700 13px var(--display);
+  display:block;
+}
+
+.grade-card small{
+  font-size:10px;
+  color:#8b8492;
+  display:block;
+  margin-top:5px;
+}
+
+.grade-arrow{
+  position:absolute;
+  right:20px;
+  bottom:19px;
+  color:#8b76ae;
+  font-size:17px;
+}
+
+/* =====================================================
+   SUBJECT SECTION
+===================================================== */
+
+.subject-section{
+  padding:40px 0 65px;
+  border-top:1px solid var(--line);
+}
+
+/* Main subject container */
+
+#subjectGrid{
+  display:flex;
+  flex-direction:column;
+  gap:48px;
+  width:100%;
+}
+
+/* Each subject category */
+
+.subject-group{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:14px;
+  width:100%;
+  align-items:stretch;
+}
+
+/* Category heading */
+
+.subject-group-heading{
+  grid-column:1 / -1;
+  width:100%;
+  margin:0 0 5px !important;
+  padding:0 0 15px;
+  border-bottom:1px solid #eee9f2;
+}
+
+.subject-group-heading h2{
+  font:800 clamp(20px,2.5vw,27px)/1.2 var(--display);
+  letter-spacing:-.045em;
+  color:var(--ink);
+  margin:0 0 7px;
+}
+
+.subject-group-heading p{
+  font-size:11px;
+  color:#827b8b;
+  line-height:1.8;
+  margin:0;
+}
+
+/* Subject cards */
+
+.subject-card{
+  background:#fff;
+  border:1px solid #ebe7f0;
+  padding:22px;
+  min-height:225px;
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  transition:transform .2s,border-color .2s,box-shadow .2s;
+}
+
+.subject-card:hover{
+  border-color:#cbbcdc;
+  transform:translateY(-3px);
+  box-shadow:0 12px 28px #3e2d570c;
+}
+
+.subject-featured{
+  background:#f8f5fb;
+  border-color:#d9cde8;
+}
+
+.subject-code{
+  font-size:8px;
+  letter-spacing:.16em;
+  color:#988aa6;
+  font-weight:700;
+}
+
+.subject-symbol{
+  position:absolute;
+  right:20px;
+  top:18px;
+  font:700 24px var(--display);
+  color:#a28cbe;
+}
+
+.subject-card h3{
+  font:700 17px var(--display);
+  margin:27px 0 8px;
+  letter-spacing:-.025em;
+  color:var(--ink);
+}
+
+.subject-card p{
+  font-size:10px;
+  color:#817a8b;
+  line-height:1.8;
+  margin:0 0 15px;
+  max-width:290px;
+}
+
+.subject-status{
+  font-size:8px;
+  color:#8e79ad;
+  letter-spacing:.06em;
+  font-weight:700;
+  margin-top:auto;
+  padding-top:10px;
+}
+
+.subject-link{
+  display:inline-flex;
+  gap:8px;
+  align-items:center;
+  color:#675286;
+  font-size:9px;
+  font-weight:700;
+  text-decoration:none;
+  margin-top:12px;
+  border-bottom:1px solid #c9bbda;
+  padding-bottom:4px;
+}
+
+.subject-link:hover{
+  color:#967bb8;
+}
+
+/* =====================================================
+   DISCLAIMER
+===================================================== */
+
+.stage-disclaimer{
+  font-size:9px;
+  color:#9992a0;
+  line-height:1.7;
+  margin:25px 0 0;
+}
+
+/* =====================================================
+   CALL TO ACTION
+===================================================== */
+
+.stage-cta{
+  background:#55436f;
+  color:#fff;
+  padding:36px 40px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:25px;
+  border-radius:4px;
+}
+
+.stage-cta .eyebrow{
+  color:#d4c6e5;
+  font-size:8px;
+  letter-spacing:.17em;
+}
+
+.stage-cta h2{
+  font:800 clamp(25px,3.4vw,36px)/1.1 var(--display);
+  letter-spacing:-.05em;
+  margin:12px 0;
+}
+
+.stage-cta h2 em{
+  color:#d9c9ef;
+}
+
+.stage-cta p{
+  font-size:10px;
+  color:#e0d9e8;
+  margin:0;
+}
+
+.button-light{
+  background:#fff;
+  color:#594772;
+  white-space:nowrap;
+}
+
+.stage-footer{
+  margin-top:0;
+}
+
+.stage-nav a.active{
+  color:#70568f;
+  font-weight:700;
+}
+
+/* =====================================================
+   TABLET
+===================================================== */
+
+@media(max-width:900px){
+
+  .subject-group{
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+
+}
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media(max-width:760px){
+
+  .stage-main{
+    padding:20px 6% 65px;
+  }
+
+  .stage-hero{
+    grid-template-columns:1fr;
+    gap:25px;
+    padding:20px 0 40px;
+  }
+
+  .stage-hero-art{
+    min-height:260px;
+  }
+
+  .stage-art-card{
+    width:175px;
+    height:210px;
+  }
+
+  .stage-section-heading{
+    align-items:flex-start;
+    flex-direction:column;
+    gap:10px;
+  }
+
+  .grade-grid{
+    gap:9px;
+  }
+
+  .grade-card{
+    padding:16px;
+    min-height:175px;
+  }
+
+  .grade-large{
+    font-size:42px;
+  }
+
+  .subject-group{
+    gap:12px;
+  }
+
+  .subject-card{
+    padding:19px;
+    min-height:215px;
+  }
+
+  .subject-group-heading{
+    margin-bottom:3px !important;
+  }
+
+  #subjectGrid{
+    gap:38px;
+  }
+
+  .stage-cta{
+    padding:27px;
+    align-items:flex-start;
+    flex-direction:column;
+  }
+
+  .stage-nav{
+    display:none;
+  }
+
+}
+
+/* =====================================================
+   SMALL MOBILE
+===================================================== */
+
+@media(max-width:480px){
+
+  .grade-grid{
+    grid-template-columns:1fr;
+  }
+
+  .grade-card{
+    min-height:135px;
+    padding:17px 20px;
+  }
+
+  .grade-large{
+    font-size:36px;
+    margin:12px 0 5px;
+  }
+
+  .subject-group{
+    grid-template-columns:1fr;
+    gap:11px;
+  }
+
+  .subject-card{
+    min-height:195px;
+  }
+
+  .stage-hero h1{
+    font-size:48px;
+  }
+
+  .stage-hero-art{
+    min-height:230px;
+  }
+
+}
+/* FLOATING BOOK — SCHOOL PAGE */
+
+.stage-art-card {
+    animation: schoolBookFloat 4s ease-in-out infinite;
+}
+
+@keyframes schoolBookFloat {
+    0%, 100% {
+        transform: translateY(0) rotate(-5deg);
+    }
+
+    50% {
+        transform: translateY(-12px) rotate(-5deg);
+    }
+}
+
+/* Respect reduced-motion settings */
+@media (prefers-reduced-motion: reduce) {
+    .stage-art-card {
+        animation: none;
+    }
+}
+
+/* =====================================================
+   REV STUDY — SCHOOL RESOURCE LIBRARY
+===================================================== */
+
+.school-resource-library {
+    margin-top: 55px;
+    padding: 35px;
+    border: 1px solid rgba(151, 112, 190, 0.22);
+    border-radius: 22px;
+    background: rgba(255, 255, 255, 0.75);
+    scroll-margin-top: 35px;
+}
+
+.school-resource-library[hidden],
+.school-pdf-viewer[hidden] {
+    display: none !important;
+}
+
+.school-resource-heading {
+    margin-bottom: 28px;
+}
+
+.school-resource-heading h2 {
+    margin: 12px 0;
+}
+
+.school-resource-heading h2 em {
+    color: #9470b8;
+    font-style: normal;
+}
+
+.school-resource-count {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 7px 13px;
+    border-radius: 30px;
+    background: #f0e8f8;
+    color: #75518f;
+    font-size: 0.82rem;
+    font-weight: 600;
+}
+
+.school-resource-list {
+    display: grid;
+    gap: 13px;
+}
+
+.school-resource-item {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 19px;
+    border: 1px solid #eee6f4;
+    border-radius: 15px;
+    background: #ffffff;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.school-resource-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(91, 63, 116, 0.08);
+}
+
+.school-resource-number {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    border-radius: 13px;
+    background: #f0e8f8;
+    color: #805ca1;
+    font-weight: 700;
+}
+
+.school-resource-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.school-resource-info h3 {
+    margin: 0 0 5px;
+    font-size: 0.82rem;
+    color: #9678ad;
+}
+
+.school-resource-info p {
+    margin: 0 0 6px;
+    font-weight: 600;
+    color: #30283a;
+}
+
+.school-resource-info span {
+    color: #88808e;
+    font-size: 0.78rem;
+}
+
+.school-resource-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.school-read-button,
+.school-download-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 15px;
+    border: 0;
+    border-radius: 9px;
+    font: inherit;
+    font-size: 0.82rem;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.school-read-button {
+    background: #eee5f6;
+    color: #75518f;
+}
+
+.school-download-button {
+    background: #795a96;
+    color: #ffffff;
+}
+
+.school-read-button:hover,
+.school-download-button:hover {
+    transform: translateY(-2px);
+    filter: brightness(0.97);
+}
+
+.school-pdf-viewer {
+    margin-top: 35px;
+    padding: 20px;
+    border: 1px solid #e9dff1;
+    border-radius: 16px;
+    background: #ffffff;
+    scroll-margin-top: 25px;
+}
+
+.school-pdf-viewer-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.school-pdf-viewer-heading span {
+    color: #9470b8;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.school-pdf-viewer-heading h3 {
+    margin: 5px 0 0;
+}
+
+.school-close-pdf {
+    padding: 9px 13px;
+    border: 1px solid #e9dff1;
+    border-radius: 9px;
+    background: #ffffff;
+    color: #75518f;
+    cursor: pointer;
+}
+
+.school-pdf-viewer iframe {
+    display: block;
+    width: 100%;
+    height: 720px;
+    border: 1px solid #eee6f4;
+    border-radius: 10px;
+    background: #f8f6fa;
+}
+
+.school-pdf-fallback {
+    margin: 13px 0 0;
+    color: #77707e;
+    font-size: 0.85rem;
+}
+
+.school-pdf-fallback a {
+    color: #805ca1;
+    font-weight: 600;
+}
+
+
+/* =====================================================
+   GRADE 7 MATHEMATICS — RESPONSIVE LAYOUT
+===================================================== */
+
+@media (max-width: 700px) {
+
+    .school-resource-library {
+        padding: 20px;
+        margin-top: 35px;
+    }
+
+    .school-resource-item {
+        align-items: flex-start;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .school-resource-info {
+        flex-basis: calc(100% - 60px);
+    }
+
+    .school-resource-actions {
+        width: 100%;
+        padding-left: 57px;
+    }
+
+    .school-read-button,
+    .school-download-button {
+        flex: 1;
+        padding: 10px;
+        font-size: 0.75rem;
+    }
+
+    .school-pdf-viewer {
+        padding: 12px;
+    }
+
+    .school-pdf-viewer iframe {
+        height: 520px;
+    }
+
+    .school-pdf-viewer-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+}
+#schoolPdfObject {
+    display: block;
+    width: 100%;
+    height: 720px;
+    border: 1px solid #eee6f4;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#schoolPdfFrame {
+    width: 100%;
+    height: 720px;
+    border: 0;
+}
